@@ -1,0 +1,80 @@
+[
+  {
+    "model": "store.product",
+    "pk": 1,
+    "fields": {
+      "name": "Wireless Mouse",
+      "slug": "wireless-mouse",
+      "description": "A comfortable wireless mouse with a 12-month battery life.",
+      "price": "19.99",
+      "stock": 50,
+      "image_url": "https://picsum.photos/seed/wireless-mouse/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 2,
+    "fields": {
+      "name": "Mechanical Keyboard",
+      "slug": "mechanical-keyboard",
+      "description": "Tactile mechanical keyboard with hot-swappable switches.",
+      "price": "79.99",
+      "stock": 25,
+      "image_url": "https://picsum.photos/seed/mechanical-keyboard/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 3,
+    "fields": {
+      "name": "27-inch Monitor",
+      "slug": "27-inch-monitor",
+      "description": "1440p IPS monitor with a 144Hz refresh rate.",
+      "price": "249.99",
+      "stock": 10,
+      "image_url": "https://picsum.photos/seed/monitor/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 4,
+    "fields": {
+      "name": "USB-C Hub",
+      "slug": "usb-c-hub",
+      "description": "7-in-1 USB-C hub with HDMI, USB-A, and SD card slots.",
+      "price": "34.50",
+      "stock": 40,
+      "image_url": "https://picsum.photos/seed/usb-c-hub/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 5,
+    "fields": {
+      "name": "Webcam 1080p",
+      "slug": "webcam-1080p",
+      "description": "Full HD webcam with a built-in privacy shutter.",
+      "price": "45.00",
+      "stock": 30,
+      "image_url": "https://picsum.photos/seed/webcam/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 6,
+    "fields": {
+      "name": "Laptop Stand",
+      "slug": "laptop-stand",
+      "description": "Adjustable aluminum laptop stand for better posture.",
+      "price": "29.99",
+      "stock": 60,
+      "image_url": "https://picsum.photos/seed/laptop-stand/400/300",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]
